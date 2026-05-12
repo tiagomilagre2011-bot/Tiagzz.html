@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TIAGZZX7 - OFICIAL</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#ff00ff',
+                        secondary: '#00ffff',
+                        accent: '#ffcc00',
+                        dark: '#05050f',
+                    },
+                    animation: {
+                        'color': 'color 5s linear infinite',
+                        'float': 'float 3s ease-in-out infinite',
+                        'pulse-fast': 'pulse 1s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    },
+                    keyframes: {
+                        color: {
+                            '0%, 100%': { backgroundColor: '#ff00ff' },
+                            '33%': { backgroundColor: '#00ffff' },
+                            '66%': { backgroundColor: '#ffcc00' },
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .text-gradient {
+                background-clip: text;
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+            }
+            .glow-multi {
+                filter: drop-shadow(0 0 10px #ff00ff) drop-shadow(0 0 20px #00ffff);
+            }
+            .bg-animated {
+                background: linear-gradient(45deg, #05050f, #101025, #05050f);
+                background-size: 200% 200%;
+                animation: gradient 5s ease infinite;
+            }
+            @keyframes gradient {
+                0% { background-position: 0% 50%; }
+                50% { background-position: 100% 50%; }
+                100% { background-position: 0% 50%; }
+            }
+        }
+    </style>
+</head>
+<body class="bg-dark text-white font-sans bg-animated overflow-x-hidden">
+
+    <!-- BOTÃO INSCREVA-SE FIXO -->
+    <a href="https://www.youtube.com/@tiagzzx7" target="_blank" class="fixed top-4 right-4 z-[9999] bg-red-600 hover:bg-red-700 text-white font-bold py-3 px-6 rounded-full shadow-lg animate-pulse-fast flex items-center gap-2 border-2 border-white">
+        <i class="fab fa-youtube text-xl"></i>
+        <span>INSCREVA-SE</span>
+    </a>
+
+    <!-- HEADER -->
+    <header class="py-6 relative">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-6xl font-black mb-2">
+                <span class="bg-gradient-to-r from-primary via-secondary to-accent text-gradient glow-multi">TIAGZZX7</span>
+            </h1>
+            <p class="text-xl text-green-400 font-bold">🔒 https://tiagzzx7.github.io</p>
+        </div>
+    </header>
+
+    <!-- LINKS PRINCIPAIS -->
+    <section class="py-10 relative">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-16 animate-float">
+                🎮 SELECIONE ABAIXO 🎮
+            </h2>
+            
+            <div class="flex flex-col md:flex-row justify-center items-center gap-10">
+                
+                <!-- BOTÃO 1 -->
+                <a href="https://alpharede.com/HS-PESC" target="_blank" class="group relative w-full md:w-80 h-60 bg-gradient-to-br from-purple-700/30 to-blue-700/30 rounded-2xl border-2 border-primary flex items-center justify-center transition-all duration-300 hover:scale-105 hover:border-secondary overflow-hidden">
+                    <div class="absolute inset-0 bg-gradient-to-r from-primary/20 to-secondary/20 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                    <div class="text-center z-10">
+                        <div class="text-7xl mb-4 text-primary group-hover:text-secondary transition-colors">
+                            <i class="fas fa-hand-rock"></i>
+                        </div>
+                        <h3 class="text-3xl font-black tracking-wider">HS PESCOÇO</h3>
+                    </div>
+                </a>
+
+                <!-- BOTÃO 2 -->
+                <a href="https://alpharede.com/HS-PEITO" target="_blank" class="group relative w-full md:w-80 h-60 bg-gradient-to-br from-yellow-700/30 to-red-700/30 rounded-2xl border-2 border-accent flex items-center justify-center transition-all duration-300 hover:scale-105 hover:border-primary overflow-hidden">
+                    <div class="absolute inset-0 bg-gradient-to-r from-accent/20 to-primary/20 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                    <div class="text-center z-10">
+                        <div class="text-7xl mb-4 text-accent group-hover:text-primary transition-colors">
+                            <i class="fas fa-shield-heart"></i>
+                        </div>
+                        <h3 class="text-3xl font-black tracking-wider">HS PEITO</h3>
+                    </div>
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="py-10 border-t border-white/10 mt-20">
+        <div class="container mx-auto px-4 text-center">
+            <p class="text-2xl md:text-4xl font-bold">
+                Powered by <span class="text-accent">tiagzzx7</span> <span class="text-primary">⚔️</span>
+            </p>
+            <p class="text-sm text-gray-500 mt-4">Site Hospedado no GitHub | 24h Online | Permanente</p>
+        </div>
+    </footer>
+
+</body>
+  </html>
+  
